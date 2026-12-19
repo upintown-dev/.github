@@ -17,9 +17,11 @@ Vous faites votre métier, UpInTown s'occupe du reste.
 
 ### Ce dont UpInTown s'occupe
 
-- **Le site** : pensé pour votre métier, rapide sur téléphone, mis à jour quand vous en avez besoin.
-- **Les e-mails** : une adresse professionnelle à votre nom.
-- **La présence Google** : une fiche à jour, des avis qui reçoivent une réponse.
+- **Création de site internet** : un site clair et professionnel, qui rassure et permet de vous joindre en un clic. Textes rédigés pour vous.
+- **Entretien du site** : il reste en ligne, sécurisé et à jour.
+- **E-mail professionnel** : contact@votre-entreprise.be, configurée et gérée pour vous.
+- **Fiche Google et avis** : une fiche complète, des avis qui reçoivent une réponse.
+- **Être trouvé sur Google** : chaque mois, les vraies recherches de vos clients sont analysées et vos pages ajustées.
 
 ### Comment ça marche
 
